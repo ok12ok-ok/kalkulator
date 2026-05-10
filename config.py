@@ -1,0 +1,5 @@
+GLAVNI_NASLOV="kalkulator"
+FONT_EKRAN="Arial 20"
+FONT_DUGMICI="Arial 15"
+BOJA_POZADINE="#f0f0f0"
+BOJA_DUGMETA="#ffffff"
